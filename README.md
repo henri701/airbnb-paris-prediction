@@ -1,6 +1,6 @@
 # Predicting the nightly price of Paris Airbnb listings
 
-Henri Bellamy & Timotée Richard, Machine Learning, Université Paris-Saclay, 2026
+Henri Bellamy & Timotée Richard, Machine Learning, Université Évry Paris-Saclay, 2026
 
 ## Question
 
